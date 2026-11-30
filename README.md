@@ -162,6 +162,7 @@ my java progarm practice
 | [2614-prime-in-diagonal](https://github.com/premkumar-21851/java-practice/tree/master/2614-prime-in-diagonal) |
 | [2651-calculate-delayed-arrival-time](https://github.com/premkumar-21851/java-practice/tree/master/2651-calculate-delayed-arrival-time) |
 | [2652-sum-multiples](https://github.com/premkumar-21851/java-practice/tree/master/2652-sum-multiples) |
+| [2769-find-the-maximum-achievable-number](https://github.com/premkumar-21851/java-practice/tree/master/2769-find-the-maximum-achievable-number) |
 | [2843-count-symmetric-integers](https://github.com/premkumar-21851/java-practice/tree/master/2843-count-symmetric-integers) |
 | [3099-harshad-number](https://github.com/premkumar-21851/java-practice/tree/master/3099-harshad-number) |
 | [3280-convert-date-to-binary](https://github.com/premkumar-21851/java-practice/tree/master/3280-convert-date-to-binary) |
