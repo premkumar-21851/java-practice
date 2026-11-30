@@ -33,6 +33,7 @@ my java progarm practice
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/premkumar-21851/java-practice/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/premkumar-21851/java-practice/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/premkumar-21851/java-practice/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [1357-apply-discount-every-n-orders](https://github.com/premkumar-21851/java-practice/tree/master/1357-apply-discount-every-n-orders) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/premkumar-21851/java-practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/premkumar-21851/java-practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1512-number-of-good-pairs](https://github.com/premkumar-21851/java-practice/tree/master/1512-number-of-good-pairs) |
@@ -208,6 +209,7 @@ my java progarm practice
 | [0349-intersection-of-two-arrays](https://github.com/premkumar-21851/java-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/premkumar-21851/java-practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0771-jewels-and-stones](https://github.com/premkumar-21851/java-practice/tree/master/0771-jewels-and-stones) |
+| [1357-apply-discount-every-n-orders](https://github.com/premkumar-21851/java-practice/tree/master/1357-apply-discount-every-n-orders) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/premkumar-21851/java-practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/premkumar-21851/java-practice/tree/master/1512-number-of-good-pairs) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/premkumar-21851/java-practice/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -410,4 +412,8 @@ my java progarm practice
 |  |
 | ------- |
 | [0463-island-perimeter](https://github.com/premkumar-21851/java-practice/tree/master/0463-island-perimeter) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/premkumar-21851/java-practice/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
