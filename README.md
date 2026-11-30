@@ -69,6 +69,7 @@ my java progarm practice
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/premkumar-21851/java-practice/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/premkumar-21851/java-practice/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/premkumar-21851/java-practice/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3432-count-partitions-with-even-sum-difference](https://github.com/premkumar-21851/java-practice/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3467-transform-array-by-parity](https://github.com/premkumar-21851/java-practice/tree/master/3467-transform-array-by-parity) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/premkumar-21851/java-practice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/premkumar-21851/java-practice/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
@@ -170,6 +171,7 @@ my java progarm practice
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/premkumar-21851/java-practice/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3360-stone-removal-game](https://github.com/premkumar-21851/java-practice/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/premkumar-21851/java-practice/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3432-count-partitions-with-even-sum-difference](https://github.com/premkumar-21851/java-practice/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3516-find-closest-person](https://github.com/premkumar-21851/java-practice/tree/master/3516-find-closest-person) |
 | [3536-maximum-product-of-two-digits](https://github.com/premkumar-21851/java-practice/tree/master/3536-maximum-product-of-two-digits) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/premkumar-21851/java-practice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -365,6 +367,7 @@ my java progarm practice
 | [2485-find-the-pivot-integer](https://github.com/premkumar-21851/java-practice/tree/master/2485-find-the-pivot-integer) |
 | [2574-left-and-right-sum-differences](https://github.com/premkumar-21851/java-practice/tree/master/2574-left-and-right-sum-differences) |
 | [3364-minimum-positive-sum-subarray](https://github.com/premkumar-21851/java-practice/tree/master/3364-minimum-positive-sum-subarray) |
+| [3432-count-partitions-with-even-sum-difference](https://github.com/premkumar-21851/java-practice/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Interactive
 |  |
 | ------- |
