@@ -302,6 +302,7 @@ my java progarm practice
 | [0709-to-lower-case](https://github.com/premkumar-21851/java-practice/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/premkumar-21851/java-practice/tree/master/0771-jewels-and-stones) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/premkumar-21851/java-practice/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1678-goal-parser-interpretation](https://github.com/premkumar-21851/java-practice/tree/master/1678-goal-parser-interpretation) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/premkumar-21851/java-practice/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1773-count-items-matching-a-rule](https://github.com/premkumar-21851/java-practice/tree/master/1773-count-items-matching-a-rule) |
 | [1816-truncate-sentence](https://github.com/premkumar-21851/java-practice/tree/master/1816-truncate-sentence) |
