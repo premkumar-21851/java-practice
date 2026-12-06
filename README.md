@@ -333,6 +333,7 @@ my java progarm practice
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/premkumar-21851/java-practice/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [3146-permutation-difference-between-two-strings](https://github.com/premkumar-21851/java-practice/tree/master/3146-permutation-difference-between-two-strings) |
 | [3280-convert-date-to-binary](https://github.com/premkumar-21851/java-practice/tree/master/3280-convert-date-to-binary) |
+| [3340-check-balanced-string](https://github.com/premkumar-21851/java-practice/tree/master/3340-check-balanced-string) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/premkumar-21851/java-practice/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3794-reverse-string-prefix](https://github.com/premkumar-21851/java-practice/tree/master/3794-reverse-string-prefix) |
 | [3838-weighted-word-mapping](https://github.com/premkumar-21851/java-practice/tree/master/3838-weighted-word-mapping) |
