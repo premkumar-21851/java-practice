@@ -257,6 +257,7 @@ my java progarm practice
 | [1051-height-checker](https://github.com/premkumar-21851/java-practice/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/premkumar-21851/java-practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/premkumar-21851/java-practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1859-sorting-the-sentence](https://github.com/premkumar-21851/java-practice/tree/master/1859-sorting-the-sentence) |
 | [2418-sort-the-people](https://github.com/premkumar-21851/java-practice/tree/master/2418-sort-the-people) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/premkumar-21851/java-practice/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2785-sort-vowels-in-a-string](https://github.com/premkumar-21851/java-practice/tree/master/2785-sort-vowels-in-a-string) |
@@ -315,6 +316,7 @@ my java progarm practice
 | [1773-count-items-matching-a-rule](https://github.com/premkumar-21851/java-practice/tree/master/1773-count-items-matching-a-rule) |
 | [1816-truncate-sentence](https://github.com/premkumar-21851/java-practice/tree/master/1816-truncate-sentence) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/premkumar-21851/java-practice/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1859-sorting-the-sentence](https://github.com/premkumar-21851/java-practice/tree/master/1859-sorting-the-sentence) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/premkumar-21851/java-practice/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2000-reverse-prefix-of-word](https://github.com/premkumar-21851/java-practice/tree/master/2000-reverse-prefix-of-word) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/premkumar-21851/java-practice/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -401,6 +403,7 @@ my java progarm practice
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/premkumar-21851/java-practice/tree/master/1051-height-checker) |
+| [1859-sorting-the-sentence](https://github.com/premkumar-21851/java-practice/tree/master/1859-sorting-the-sentence) |
 ## Linked List
 |  |
 | ------- |
