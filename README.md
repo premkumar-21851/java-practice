@@ -205,6 +205,7 @@ my java progarm practice
 | [2553-separate-the-digits-in-an-array](https://github.com/premkumar-21851/java-practice/tree/master/2553-separate-the-digits-in-an-array) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/premkumar-21851/java-practice/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2974-minimum-number-game](https://github.com/premkumar-21851/java-practice/tree/master/2974-minimum-number-game) |
+| [3174-clear-digits](https://github.com/premkumar-21851/java-practice/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/premkumar-21851/java-practice/tree/master/3360-stone-removal-game) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/premkumar-21851/java-practice/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3701-compute-alternating-sum](https://github.com/premkumar-21851/java-practice/tree/master/3701-compute-alternating-sum) |
@@ -332,6 +333,7 @@ my java progarm practice
 | [2785-sort-vowels-in-a-string](https://github.com/premkumar-21851/java-practice/tree/master/2785-sort-vowels-in-a-string) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/premkumar-21851/java-practice/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [3146-permutation-difference-between-two-strings](https://github.com/premkumar-21851/java-practice/tree/master/3146-permutation-difference-between-two-strings) |
+| [3174-clear-digits](https://github.com/premkumar-21851/java-practice/tree/master/3174-clear-digits) |
 | [3280-convert-date-to-binary](https://github.com/premkumar-21851/java-practice/tree/master/3280-convert-date-to-binary) |
 | [3340-check-balanced-string](https://github.com/premkumar-21851/java-practice/tree/master/3340-check-balanced-string) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/premkumar-21851/java-practice/tree/master/3760-maximum-substrings-with-distinct-start) |
@@ -371,6 +373,7 @@ my java progarm practice
 |  |
 | ------- |
 | [2000-reverse-prefix-of-word](https://github.com/premkumar-21851/java-practice/tree/master/2000-reverse-prefix-of-word) |
+| [3174-clear-digits](https://github.com/premkumar-21851/java-practice/tree/master/3174-clear-digits) |
 ## Newton's Method
 |  |
 | ------- |
