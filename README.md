@@ -329,6 +329,7 @@ my java progarm practice
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/premkumar-21851/java-practice/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/premkumar-21851/java-practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/premkumar-21851/java-practice/tree/master/2185-counting-words-with-a-given-prefix) |
+| [2315-count-asterisks](https://github.com/premkumar-21851/java-practice/tree/master/2315-count-asterisks) |
 | [2325-decode-the-message](https://github.com/premkumar-21851/java-practice/tree/master/2325-decode-the-message) |
 | [2418-sort-the-people](https://github.com/premkumar-21851/java-practice/tree/master/2418-sort-the-people) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/premkumar-21851/java-practice/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
