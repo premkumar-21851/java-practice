@@ -206,6 +206,7 @@ my java progarm practice
 | [2180-count-integers-with-even-digit-sum](https://github.com/premkumar-21851/java-practice/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2553-separate-the-digits-in-an-array](https://github.com/premkumar-21851/java-practice/tree/master/2553-separate-the-digits-in-an-array) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/premkumar-21851/java-practice/tree/master/2744-find-maximum-number-of-string-pairs) |
+| [2810-faulty-keyboard](https://github.com/premkumar-21851/java-practice/tree/master/2810-faulty-keyboard) |
 | [2974-minimum-number-game](https://github.com/premkumar-21851/java-practice/tree/master/2974-minimum-number-game) |
 | [3174-clear-digits](https://github.com/premkumar-21851/java-practice/tree/master/3174-clear-digits) |
 | [3248-snake-in-matrix](https://github.com/premkumar-21851/java-practice/tree/master/3248-snake-in-matrix) |
@@ -337,6 +338,7 @@ my java progarm practice
 | [2678-number-of-senior-citizens](https://github.com/premkumar-21851/java-practice/tree/master/2678-number-of-senior-citizens) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/premkumar-21851/java-practice/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2785-sort-vowels-in-a-string](https://github.com/premkumar-21851/java-practice/tree/master/2785-sort-vowels-in-a-string) |
+| [2810-faulty-keyboard](https://github.com/premkumar-21851/java-practice/tree/master/2810-faulty-keyboard) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/premkumar-21851/java-practice/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [3019-number-of-changing-keys](https://github.com/premkumar-21851/java-practice/tree/master/3019-number-of-changing-keys) |
 | [3146-permutation-difference-between-two-strings](https://github.com/premkumar-21851/java-practice/tree/master/3146-permutation-difference-between-two-strings) |
