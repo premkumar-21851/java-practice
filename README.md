@@ -224,6 +224,7 @@ my java progarm practice
 | [0242-valid-anagram](https://github.com/premkumar-21851/java-practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/premkumar-21851/java-practice/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/premkumar-21851/java-practice/tree/master/0349-intersection-of-two-arrays) |
+| [0389-find-the-difference](https://github.com/premkumar-21851/java-practice/tree/master/0389-find-the-difference) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/premkumar-21851/java-practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0771-jewels-and-stones](https://github.com/premkumar-21851/java-practice/tree/master/0771-jewels-and-stones) |
 | [1357-apply-discount-every-n-orders](https://github.com/premkumar-21851/java-practice/tree/master/1357-apply-discount-every-n-orders) |
@@ -261,6 +262,7 @@ my java progarm practice
 | [0242-valid-anagram](https://github.com/premkumar-21851/java-practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/premkumar-21851/java-practice/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/premkumar-21851/java-practice/tree/master/0349-intersection-of-two-arrays) |
+| [0389-find-the-difference](https://github.com/premkumar-21851/java-practice/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/premkumar-21851/java-practice/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/premkumar-21851/java-practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/premkumar-21851/java-practice/tree/master/0977-squares-of-a-sorted-array) |
@@ -316,6 +318,7 @@ my java progarm practice
 | [0058-length-of-last-word](https://github.com/premkumar-21851/java-practice/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/premkumar-21851/java-practice/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/premkumar-21851/java-practice/tree/master/0344-reverse-string) |
+| [0389-find-the-difference](https://github.com/premkumar-21851/java-practice/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/premkumar-21851/java-practice/tree/master/0412-fizz-buzz) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/premkumar-21851/java-practice/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0709-to-lower-case](https://github.com/premkumar-21851/java-practice/tree/master/0709-to-lower-case) |
@@ -366,6 +369,7 @@ my java progarm practice
 | [0231-power-of-two](https://github.com/premkumar-21851/java-practice/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/premkumar-21851/java-practice/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/premkumar-21851/java-practice/tree/master/0342-power-of-four) |
+| [0389-find-the-difference](https://github.com/premkumar-21851/java-practice/tree/master/0389-find-the-difference) |
 | [0832-flipping-an-image](https://github.com/premkumar-21851/java-practice/tree/master/0832-flipping-an-image) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/premkumar-21851/java-practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/premkumar-21851/java-practice/tree/master/1486-xor-operation-in-an-array) |
