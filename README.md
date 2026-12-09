@@ -221,6 +221,7 @@ my java progarm practice
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/premkumar-21851/java-practice/tree/master/0202-happy-number) |
+| [0242-valid-anagram](https://github.com/premkumar-21851/java-practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/premkumar-21851/java-practice/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/premkumar-21851/java-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/premkumar-21851/java-practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -257,6 +258,7 @@ my java progarm practice
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/premkumar-21851/java-practice/tree/master/0088-merge-sorted-array) |
+| [0242-valid-anagram](https://github.com/premkumar-21851/java-practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/premkumar-21851/java-practice/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/premkumar-21851/java-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/premkumar-21851/java-practice/tree/master/0414-third-maximum-number) |
@@ -312,6 +314,7 @@ my java progarm practice
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/premkumar-21851/java-practice/tree/master/0058-length-of-last-word) |
+| [0242-valid-anagram](https://github.com/premkumar-21851/java-practice/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/premkumar-21851/java-practice/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/premkumar-21851/java-practice/tree/master/0412-fizz-buzz) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/premkumar-21851/java-practice/tree/master/0557-reverse-words-in-a-string-iii) |
