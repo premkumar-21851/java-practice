@@ -3,36 +3,19 @@ class Solution {
         int l1 = word1.length();
         int l2 = word2.length();
 
-        String result="";
-        if(l1==l2)
-        {
-            for(int i=0;i<l1;i++)
-            {
-                result+=word1.charAt(i);
-                result+=word2.charAt(i);
-            }
-        }
-        else if(l1<l2)
-        {
-            for(int i=0;i<l1;i++)
-            {
-                result+=word1.charAt(i);
-                result+=word2.charAt(i);            
-            }
+        StringBuilder result = new StringBuilder();
 
-            result+=word2.substring(l1);
-        }
-        else
-        {
-            for(int i=0;i<l2;i++)
-            {
-                result+=word1.charAt(i);
-                result+=word2.charAt(i);            
-            }
+        int i = 0;
 
-            result+=word1.substring(l2);
+        while(i < l1 && i < l2) {
+            result.append(word1.charAt(i));
+            result.append(word2.charAt(i));
+            i++;
         }
 
-        return result;
+        result.append(word1.substring(i));
+        result.append(word2.substring(i));
+
+        return result.toString();
     }
 }
