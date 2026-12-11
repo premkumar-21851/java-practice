@@ -205,6 +205,7 @@ my java progarm practice
 | [2022-convert-1d-array-into-2d-array](https://github.com/premkumar-21851/java-practice/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2169-count-operations-to-obtain-zero](https://github.com/premkumar-21851/java-practice/tree/master/2169-count-operations-to-obtain-zero) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/premkumar-21851/java-practice/tree/master/2180-count-integers-with-even-digit-sum) |
+| [2390-removing-stars-from-a-string](https://github.com/premkumar-21851/java-practice/tree/master/2390-removing-stars-from-a-string) |
 | [2553-separate-the-digits-in-an-array](https://github.com/premkumar-21851/java-practice/tree/master/2553-separate-the-digits-in-an-array) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/premkumar-21851/java-practice/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2810-faulty-keyboard](https://github.com/premkumar-21851/java-practice/tree/master/2810-faulty-keyboard) |
@@ -341,6 +342,7 @@ my java progarm practice
 | [2185-counting-words-with-a-given-prefix](https://github.com/premkumar-21851/java-practice/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2315-count-asterisks](https://github.com/premkumar-21851/java-practice/tree/master/2315-count-asterisks) |
 | [2325-decode-the-message](https://github.com/premkumar-21851/java-practice/tree/master/2325-decode-the-message) |
+| [2390-removing-stars-from-a-string](https://github.com/premkumar-21851/java-practice/tree/master/2390-removing-stars-from-a-string) |
 | [2418-sort-the-people](https://github.com/premkumar-21851/java-practice/tree/master/2418-sort-the-people) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/premkumar-21851/java-practice/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2678-number-of-senior-citizens](https://github.com/premkumar-21851/java-practice/tree/master/2678-number-of-senior-citizens) |
@@ -392,6 +394,7 @@ my java progarm practice
 |  |
 | ------- |
 | [2000-reverse-prefix-of-word](https://github.com/premkumar-21851/java-practice/tree/master/2000-reverse-prefix-of-word) |
+| [2390-removing-stars-from-a-string](https://github.com/premkumar-21851/java-practice/tree/master/2390-removing-stars-from-a-string) |
 | [3174-clear-digits](https://github.com/premkumar-21851/java-practice/tree/master/3174-clear-digits) |
 ## Newton's Method
 |  |
