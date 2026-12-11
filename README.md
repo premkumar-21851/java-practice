@@ -210,6 +210,7 @@ my java progarm practice
 | [2744-find-maximum-number-of-string-pairs](https://github.com/premkumar-21851/java-practice/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2810-faulty-keyboard](https://github.com/premkumar-21851/java-practice/tree/master/2810-faulty-keyboard) |
 | [2974-minimum-number-game](https://github.com/premkumar-21851/java-practice/tree/master/2974-minimum-number-game) |
+| [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/premkumar-21851/java-practice/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3174-clear-digits](https://github.com/premkumar-21851/java-practice/tree/master/3174-clear-digits) |
 | [3248-snake-in-matrix](https://github.com/premkumar-21851/java-practice/tree/master/3248-snake-in-matrix) |
 | [3360-stone-removal-game](https://github.com/premkumar-21851/java-practice/tree/master/3360-stone-removal-game) |
@@ -352,6 +353,7 @@ my java progarm practice
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/premkumar-21851/java-practice/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [3019-number-of-changing-keys](https://github.com/premkumar-21851/java-practice/tree/master/3019-number-of-changing-keys) |
 | [3146-permutation-difference-between-two-strings](https://github.com/premkumar-21851/java-practice/tree/master/3146-permutation-difference-between-two-strings) |
+| [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/premkumar-21851/java-practice/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3174-clear-digits](https://github.com/premkumar-21851/java-practice/tree/master/3174-clear-digits) |
 | [3248-snake-in-matrix](https://github.com/premkumar-21851/java-practice/tree/master/3248-snake-in-matrix) |
 | [3280-convert-date-to-binary](https://github.com/premkumar-21851/java-practice/tree/master/3280-convert-date-to-binary) |
