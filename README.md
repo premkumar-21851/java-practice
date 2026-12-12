@@ -89,6 +89,7 @@ my java progarm practice
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/premkumar-21851/java-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/premkumar-21851/java-practice/tree/master/0027-remove-element) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/premkumar-21851/java-practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/premkumar-21851/java-practice/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/premkumar-21851/java-practice/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/premkumar-21851/java-practice/tree/master/0202-happy-number) |
@@ -320,6 +321,7 @@ my java progarm practice
 ## String
 |  |
 | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/premkumar-21851/java-practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/premkumar-21851/java-practice/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/premkumar-21851/java-practice/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/premkumar-21851/java-practice/tree/master/0344-reverse-string) |
@@ -482,6 +484,7 @@ my java progarm practice
 ## String Matching
 |  |
 | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/premkumar-21851/java-practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/premkumar-21851/java-practice/tree/master/2185-counting-words-with-a-given-prefix) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/premkumar-21851/java-practice/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Trie
@@ -496,4 +499,16 @@ my java progarm practice
 |  |
 | ------- |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/premkumar-21851/java-practice/tree/master/3042-count-prefix-and-suffix-pairs-i) |
+## Z Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/premkumar-21851/java-practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/premkumar-21851/java-practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/premkumar-21851/java-practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->
