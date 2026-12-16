@@ -15,6 +15,7 @@ my java progarm practice
 | [0136-single-number](https://github.com/premkumar-21851/java-practice/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/premkumar-21851/java-practice/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/premkumar-21851/java-practice/tree/master/0204-count-primes) |
+| [0217-contains-duplicate](https://github.com/premkumar-21851/java-practice/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/premkumar-21851/java-practice/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/premkumar-21851/java-practice/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/premkumar-21851/java-practice/tree/master/0349-intersection-of-two-arrays) |
@@ -229,6 +230,7 @@ my java progarm practice
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/premkumar-21851/java-practice/tree/master/0202-happy-number) |
+| [0217-contains-duplicate](https://github.com/premkumar-21851/java-practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/premkumar-21851/java-practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/premkumar-21851/java-practice/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/premkumar-21851/java-practice/tree/master/0349-intersection-of-two-arrays) |
@@ -267,6 +269,7 @@ my java progarm practice
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/premkumar-21851/java-practice/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/premkumar-21851/java-practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/premkumar-21851/java-practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/premkumar-21851/java-practice/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/premkumar-21851/java-practice/tree/master/0349-intersection-of-two-arrays) |
