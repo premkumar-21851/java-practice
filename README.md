@@ -219,6 +219,7 @@ my java progarm practice
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/premkumar-21851/java-practice/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3174-clear-digits](https://github.com/premkumar-21851/java-practice/tree/master/3174-clear-digits) |
 | [3248-snake-in-matrix](https://github.com/premkumar-21851/java-practice/tree/master/3248-snake-in-matrix) |
+| [3271-hash-divided-string](https://github.com/premkumar-21851/java-practice/tree/master/3271-hash-divided-string) |
 | [3360-stone-removal-game](https://github.com/premkumar-21851/java-practice/tree/master/3360-stone-removal-game) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/premkumar-21851/java-practice/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3701-compute-alternating-sum](https://github.com/premkumar-21851/java-practice/tree/master/3701-compute-alternating-sum) |
@@ -368,6 +369,7 @@ my java progarm practice
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/premkumar-21851/java-practice/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3174-clear-digits](https://github.com/premkumar-21851/java-practice/tree/master/3174-clear-digits) |
 | [3248-snake-in-matrix](https://github.com/premkumar-21851/java-practice/tree/master/3248-snake-in-matrix) |
+| [3271-hash-divided-string](https://github.com/premkumar-21851/java-practice/tree/master/3271-hash-divided-string) |
 | [3280-convert-date-to-binary](https://github.com/premkumar-21851/java-practice/tree/master/3280-convert-date-to-binary) |
 | [3340-check-balanced-string](https://github.com/premkumar-21851/java-practice/tree/master/3340-check-balanced-string) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/premkumar-21851/java-practice/tree/master/3760-maximum-substrings-with-distinct-start) |
