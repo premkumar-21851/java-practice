@@ -238,6 +238,7 @@ my java progarm practice
 | [0242-valid-anagram](https://github.com/premkumar-21851/java-practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/premkumar-21851/java-practice/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/premkumar-21851/java-practice/tree/master/0349-intersection-of-two-arrays) |
+| [0387-first-unique-character-in-a-string](https://github.com/premkumar-21851/java-practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/premkumar-21851/java-practice/tree/master/0389-find-the-difference) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/premkumar-21851/java-practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0771-jewels-and-stones](https://github.com/premkumar-21851/java-practice/tree/master/0771-jewels-and-stones) |
@@ -262,6 +263,7 @@ my java progarm practice
 ## Counting
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/premkumar-21851/java-practice/tree/master/0387-first-unique-character-in-a-string) |
 | [1512-number-of-good-pairs](https://github.com/premkumar-21851/java-practice/tree/master/1512-number-of-good-pairs) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/premkumar-21851/java-practice/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/premkumar-21851/java-practice/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
@@ -335,6 +337,7 @@ my java progarm practice
 | [0151-reverse-words-in-a-string](https://github.com/premkumar-21851/java-practice/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/premkumar-21851/java-practice/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/premkumar-21851/java-practice/tree/master/0344-reverse-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/premkumar-21851/java-practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/premkumar-21851/java-practice/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/premkumar-21851/java-practice/tree/master/0412-fizz-buzz) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/premkumar-21851/java-practice/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -524,4 +527,8 @@ my java progarm practice
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/premkumar-21851/java-practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/premkumar-21851/java-practice/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
