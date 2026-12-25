@@ -344,6 +344,7 @@ my java progarm practice
 | [0657-robot-return-to-origin](https://github.com/premkumar-21851/java-practice/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/premkumar-21851/java-practice/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/premkumar-21851/java-practice/tree/master/0771-jewels-and-stones) |
+| [1108-defanging-an-ip-address](https://github.com/premkumar-21851/java-practice/tree/master/1108-defanging-an-ip-address) |
 | [1528-shuffle-string](https://github.com/premkumar-21851/java-practice/tree/master/1528-shuffle-string) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/premkumar-21851/java-practice/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1678-goal-parser-interpretation](https://github.com/premkumar-21851/java-practice/tree/master/1678-goal-parser-interpretation) |
