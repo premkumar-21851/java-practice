@@ -344,6 +344,7 @@ my java progarm practice
 | [0657-robot-return-to-origin](https://github.com/premkumar-21851/java-practice/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/premkumar-21851/java-practice/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/premkumar-21851/java-practice/tree/master/0771-jewels-and-stones) |
+| [0796-rotate-string](https://github.com/premkumar-21851/java-practice/tree/master/0796-rotate-string) |
 | [1108-defanging-an-ip-address](https://github.com/premkumar-21851/java-practice/tree/master/1108-defanging-an-ip-address) |
 | [1528-shuffle-string](https://github.com/premkumar-21851/java-practice/tree/master/1528-shuffle-string) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/premkumar-21851/java-practice/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
@@ -502,6 +503,7 @@ my java progarm practice
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/premkumar-21851/java-practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0796-rotate-string](https://github.com/premkumar-21851/java-practice/tree/master/0796-rotate-string) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/premkumar-21851/java-practice/tree/master/2185-counting-words-with-a-given-prefix) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/premkumar-21851/java-practice/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Trie
